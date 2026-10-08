@@ -1,0 +1,54 @@
+[hidden]{display:none!important}
+.btn-full{width:100%}
+
+/* Layout */
+.cart-layout{display:grid;grid-template-columns:1fr 340px;gap:1.5rem;align-items:start}
+
+/* Itens */
+.itens{list-style:none;padding:0;display:flex;flex-direction:column;gap:.9rem}
+.item{display:grid;grid-template-columns:90px 1fr auto;gap:1rem;align-items:center;background:var(--ardosia);color:#fff;border-radius:var(--raio);padding:.8rem;box-shadow:0 2px 8px #0002}
+.item-img{background:#1d2730;border-radius:8px;height:90px;display:grid;place-items:center;font-size:2.8rem;overflow:hidden}
+.item-img img{width:100%;height:100%;object-fit:cover}
+.item h3{font-size:1.05rem}
+.item .un{color:#b8c4cc;font-size:.85rem}
+.item-fim{display:flex;flex-direction:column;align-items:flex-end;gap:.5rem}
+.item-sub{font-weight:700;color:#8ff07f;font-size:1.1rem}
+
+/* Quantidade */
+.qtd{display:inline-flex;align-items:center;margin-top:.5rem;background:#1d2730;border-radius:8px}
+.qtd button{width:34px;height:34px;border:0;background:none;color:#fff;font-size:1.2rem;cursor:pointer;border-radius:8px}
+.qtd button:hover{background:var(--verde)}
+.qtd span{min-width:2rem;text-align:center;font-weight:600}
+.remover{border:0;background:none;color:#ffb4b4;cursor:pointer;font:500 .85rem "Barlow",sans-serif}
+.remover:hover{text-decoration:underline}
+
+/* Ações abaixo da lista */
+.acoes-lista{display:flex;justify-content:space-between;margin-top:1rem;font-weight:600}
+.acoes-lista a{color:var(--verde-esc)}
+.acoes-lista a:hover,.link-btn:hover{text-decoration:underline}
+.link-btn{border:0;background:none;color:#8e1c1c;font:600 1rem "Barlow",sans-serif;cursor:pointer}
+
+/* Resumo */
+.resumo{background:var(--claro);border-radius:14px;padding:1.4rem;box-shadow:0 6px 24px #0002;position:sticky;top:1rem}
+.resumo h2{font-size:1.25rem;color:var(--verde-esc);margin-bottom:1rem}
+.resumo dl div{display:flex;justify-content:space-between;padding:.45rem 0}
+.resumo dd{margin:0;font-weight:600}
+.resumo .total{border-top:2px solid #b7cdb3;margin-top:.5rem;padding-top:.8rem;font-size:1.25rem;font-weight:700}
+.aviso-frete{font-size:.88rem;color:var(--verde);margin:.6rem 0 1rem}
+.msg-carrinho{margin-top:.8rem;font-size:.9rem;color:#14501a}
+
+/* Vazio */
+.vazio{text-align:center;background:var(--claro);border-radius:14px;padding:3rem 1rem;box-shadow:0 6px 24px #0002}
+.vazio-ico{font-size:4rem}
+.vazio h2{color:var(--verde-esc);margin:.5rem 0 .3rem}
+.vazio p{margin-bottom:1.2rem}
+
+@media (max-width:860px){
+  .cart-layout{grid-template-columns:1fr}
+  .resumo{position:static}
+}
+@media (max-width:520px){
+  .item{grid-template-columns:70px 1fr}
+  .item-img{height:70px;font-size:2.2rem}
+  .item-fim{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center}
+}

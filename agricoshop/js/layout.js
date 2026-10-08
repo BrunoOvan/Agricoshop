@@ -13,9 +13,9 @@ function renderLayout() {
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
       </button>
     </form>
-    <a class="conta" href="#"><span>Olá, <b>faça seu login</b><br>Cadastre-se</span><i class="avatar">👤</i></a>
-    <a class="pedidos" href="#">Pedidos e<br>Devoluções</a>
-    <a class="carrinho" href="#"><span class="cart-ico">🛒<b id="contador">0</b></span>Carrinho</a>
+    <a class="conta" href="login.html"><span>Olá, <b>faça seu login</b><br>Cadastre-se</span><i class="avatar">👤</i></a>
+    <a class="pedidos" href="pedidos.html">Pedidos e<br>Devoluções</a>
+    <a class="carrinho" href="carrinho.html"><span class="cart-ico">🛒<b id="contador">0</b></span>Carrinho</a>
   </header>
   <nav class="menu">
     <a class="dep" href="#">Departamentos ▾</a>
