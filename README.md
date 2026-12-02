@@ -13,6 +13,8 @@
 - **Institucional:** Páginas de sobre nós, contato, trocas e devoluções e privacidade.
 
 ---
+OBS: pra acessar o site se estar online ou não 
+link: https://agricoshop-site.onrender.com
 
 ## 🛠️ Tecnologias
 
