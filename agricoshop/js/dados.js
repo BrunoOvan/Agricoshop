@@ -1,4 +1,6 @@
-const API = "http://localhost:8080/api";
+const API = ["localhost", "127.0.0.1"].includes(location.hostname)
+  ? "http://localhost:8080/api"
+  : "https://agricoshop.onrender.com/api";
 
 // ---------- Dados (troque por uma API quando tiver back-end) ----------
 const CATEGORIAS = [
