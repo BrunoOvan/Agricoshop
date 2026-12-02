@@ -3,7 +3,7 @@
 .co-passos{display:flex;flex-direction:column;gap:1.2rem}
 .passo{background:var(--claro);border:0;border-radius:14px;padding:1.2rem 1.4rem 1.4rem;box-shadow:0 6px 24px #0002}
 .passo legend{float:left;width:100%;font-size:1.2rem;font-weight:700;color:var(--verde-esc);margin-bottom:.8rem}
-.passo legend+*{clear:both}
+.passo legend~*{clear:both}
 .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.9rem}
 .grade .larga{grid-column:span 2}
 .campo select{width:100%;padding:.7rem .8rem;border:2px solid #b7cdb3;border-radius:8px;font:inherit;background:#fff}
