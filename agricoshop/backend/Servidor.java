@@ -27,7 +27,7 @@ public class Servidor {
     interface Rota { void tratar(HttpExchange ex) throws Exception; }
 
     public static void main(String[] args) throws Exception {
-        HttpServer s = HttpServer.create(new InetSocketAddress(8080), 0);
+        HttpServer s = HttpServer.create(new InetSocketAddress(Integer.parseInt(env("PORT", "8080"))), 0);
         rota(s, "/api/cadastro", Servidor::cadastro);
         rota(s, "/api/login", Servidor::login);
         rota(s, "/api/produtos", Servidor::produtos);
@@ -39,7 +39,7 @@ public class Servidor {
         rota(s, "/api/enderecos", Servidor::enderecos);
         rota(s, "/api/enderecos/remover", Servidor::removerEndereco);
         s.start();
-        System.out.println("AgricoShop API em http://localhost:8080");
+        System.out.println("AgricoShop API rodando na porta " + env("PORT", "8080"));
     }
 
     // ---------- Cadastro e login ----------
