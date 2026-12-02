@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meu perfil — AgricoShop.com</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="css/perfil.css">
+</head>
+<body data-page="perfil">
+  <div id="header"></div>
+  <main class="container">
+    <h1 class="titulo">Meu perfil</h1>
+    <div class="perfil-grade">
+
+      <section class="caixa">
+        <h2>Meus dados</h2>
+        <div class="identidade">
+          <span class="avatar-grande" id="av-atual">👤</span>
+          <div><strong id="p-nome"></strong><br><span id="p-email"></span><br><small id="p-tipo"></small></div>
+        </div>
+      </section>
+
+      <section class="caixa">
+        <h2>Segurança</h2>
+        <form id="form-senha" class="form" novalidate>
+          <div class="campo"><label for="s-atual">Senha atual</label><input id="s-atual" type="password" autocomplete="current-password"></div>
+          <div class="campo"><label for="s-nova">Nova senha</label><input id="s-nova" type="password" autocomplete="new-password"></div>
+          <div class="campo"><label for="s-conf">Confirmar nova senha</label><input id="s-conf" type="password" autocomplete="new-password"></div>
+          <button class="btn" type="submit">Trocar senha</button>
+          <p class="msg" id="msg-senha" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="caixa larga">
+        <h2>Endereços de entrega</h2>
+        <ul class="lista-end" id="lista-end"></ul>
+        <h3>Novo endereço</h3>
+        <form id="form-end" class="form" novalidate>
+          <div class="grade">
+            <div class="campo"><label for="e-cep">CEP</label><input id="e-cep" type="text" inputmode="numeric" maxlength="9"></div>
+            <div class="campo larga"><label for="e-rua">Rua</label><input id="e-rua" type="text"></div>
+            <div class="campo"><label for="e-numero">Número</label><input id="e-numero" type="text"></div>
+            <div class="campo"><label for="e-complemento">Complemento</label><input id="e-complemento" type="text"></div>
+            <div class="campo"><label for="e-bairro">Bairro</label><input id="e-bairro" type="text"></div>
+            <div class="campo"><label for="e-cidade">Cidade</label><input id="e-cidade" type="text"></div>
+            <div class="campo"><label for="e-uf">UF</label><input id="e-uf" type="text" maxlength="2"></div>
+          </div>
+          <button class="btn" type="submit">Salvar endereço</button>
+          <p class="msg" id="msg-end" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="caixa">
+        <h2>Pedidos e devoluções</h2>
+        <p>Veja o histórico das suas compras e peça troca ou devolução.</p>
+        <a class="btn" href="pedidos.html">Ver meus pedidos</a>
+      </section>
+    </div>
+  </main>
+  <div id="footer"></div>
+  <script src="js/dados.js"></script>
+  <script src="js/carrinho.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/perfil.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+/* Listagem */
+.layout{display:grid;grid-template-columns:280px 1fr;max-width:1300px;width:100%;margin:0 auto}
+.layout>section{padding:1.5rem}
+.filtros{border-right:2px solid var(--verde-vivo);padding:1.5rem}
+.trilha{color:var(--verde);margin-bottom:1.2rem}
+.trilha strong{color:var(--verde-esc)}
+.filtros h2{font-size:1.4rem;margin-bottom:.8rem;color:var(--verde-esc)}
+.filtros h3{font-size:1rem;margin-bottom:.5rem}
+.categorias{display:flex;flex-direction:column;gap:.4rem}
+.categorias button{background:var(--ardosia);color:#fff;border:2px solid transparent;border-radius:var(--raio);padding:.6rem .9rem;text-align:left;font:600 .95rem "Barlow",sans-serif;cursor:pointer}
+.categorias button.ativo,.categorias button:hover{border-color:var(--verde-vivo)}
+.resultado{margin-bottom:1rem;color:var(--verde-esc);font-weight:500}
+
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .filtros{border-right:0;border-bottom:2px solid var(--verde-vivo)}
+  .categorias{flex-direction:row;flex-wrap:wrap}
+}
