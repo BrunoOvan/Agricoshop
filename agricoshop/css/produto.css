@@ -1,0 +1,36 @@
+[hidden]{display:none!important}
+.trilha{color:var(--verde);margin-bottom:1rem}
+.trilha a:hover{text-decoration:underline}
+.trilha strong{color:var(--verde-esc)}
+.pd{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:2rem;align-items:start;margin-bottom:2.5rem}
+.pd-img{background:var(--ardosia);border-radius:14px;aspect-ratio:1;display:grid;place-items:center;font-size:9rem;overflow:hidden;box-shadow:0 6px 24px #0002}
+.pd-img img{width:100%;height:100%;object-fit:cover}
+.pd-info{background:var(--claro);border-radius:14px;padding:1.6rem;box-shadow:0 6px 24px #0002}
+.pd-info h1{color:var(--verde-esc);font-size:1.8rem;line-height:1.2}
+.pd-cat{color:var(--verde);font-weight:600;font-size:.9rem}
+.pd-preco{font-size:2rem;font-weight:700;color:var(--verde-esc);margin:.8rem 0}
+.pd-preco small{font-size:1rem;font-weight:400;color:#5b6b58}
+.pd-preco s{font-size:1.1rem;font-weight:400;color:#7a8a77;margin-right:.4rem}
+.pd-desc{margin-bottom:1rem}
+.pd-infos{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.2rem;padding:1rem 0;border-top:2px solid #b7cdb3;border-bottom:2px solid #b7cdb3;margin-bottom:1.2rem}
+.pd-infos dt{font-weight:600}
+.pd-infos dd{margin:0}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;padding:.1rem .6rem;border-radius:99px;margin-left:.4rem}
+.tag.ok{background:#8ff07f;color:#06200a}
+.tag.alerta{background:#ffd84a;color:#000}
+.tag.fim{background:#fde0e0;color:#8e1c1c}
+.pd-compra{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.pd-qtd{display:inline-flex;align-items:center;background:var(--ardosia);border-radius:8px}
+.pd-qtd button{width:40px;height:44px;border:0;background:none;color:#fff;font-size:1.3rem;cursor:pointer;border-radius:8px}
+.pd-qtd button:hover{background:var(--verde)}
+.pd-qtd span{min-width:2.5rem;text-align:center;color:#fff;font-weight:600}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.pd-msg{margin-top:.9rem;font-weight:600;color:#14501a}
+.pd-msg.erro{color:#8e1c1c}
+.pd-msg a{text-decoration:underline}
+.nao-achou{text-align:center;background:var(--claro);border-radius:14px;padding:3rem 1rem}
+.nao-achou p{margin:.5rem 0 1.2rem}
+@media (max-width:760px){
+  .pd{grid-template-columns:1fr}
+  .pd-img{font-size:6rem;max-width:360px}
+}

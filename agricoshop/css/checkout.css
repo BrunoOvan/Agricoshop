@@ -1,0 +1,31 @@
+.btn-full{width:100%}
+.co-layout{display:grid;grid-template-columns:1fr 340px;gap:1.5rem;align-items:start}
+.co-passos{display:flex;flex-direction:column;gap:1.2rem}
+.passo{background:var(--claro);border:0;border-radius:14px;padding:1.2rem 1.4rem 1.4rem;box-shadow:0 6px 24px #0002}
+.passo legend{float:left;width:100%;font-size:1.2rem;font-weight:700;color:var(--verde-esc);margin-bottom:.8rem}
+.passo legend+*{clear:both}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.9rem}
+.grade .larga{grid-column:span 2}
+.campo select{width:100%;padding:.7rem .8rem;border:2px solid #b7cdb3;border-radius:8px;font:inherit;background:#fff}
+.campo input[type=text],.campo input[type=date]{width:100%;padding:.7rem .8rem;border:2px solid #b7cdb3;border-radius:8px;font:inherit;background:#fff}
+.campo.invalido select,.campo.invalido input{border-color:#c62828}
+.campo label small{font-weight:400;color:#5b6b58}
+.opcao{display:flex;gap:.6rem;align-items:center;padding:.6rem .8rem;border:2px solid #b7cdb3;border-radius:8px;margin-bottom:.5rem;background:#fff;cursor:pointer}
+.opcao:has(input:checked){border-color:var(--verde);background:#e6fbe9}
+.dica{font-size:.85rem;color:#5b6b58;margin-top:.5rem}
+
+.resumo{background:var(--claro);border-radius:14px;padding:1.4rem;box-shadow:0 6px 24px #0002;position:sticky;top:1rem}
+.resumo h2{font-size:1.25rem;color:var(--verde-esc);margin-bottom:.8rem}
+.resumo-itens{list-style:none;padding:0;margin-bottom:.6rem;border-bottom:2px solid #b7cdb3;font-size:.92rem}
+.resumo-itens li{display:flex;justify-content:space-between;gap:.6rem;padding:.3rem 0}
+.resumo dl div{display:flex;justify-content:space-between;padding:.4rem 0}
+.resumo dd{margin:0;font-weight:600}
+.resumo .total{border-top:2px solid #b7cdb3;margin:.4rem 0 1rem;padding-top:.8rem;font-size:1.25rem;font-weight:700}
+.voltar{display:block;text-align:center;margin-top:.8rem;color:var(--verde-esc);font-weight:600}
+.voltar:hover{text-decoration:underline}
+
+@media (max-width:860px){
+  .co-layout{grid-template-columns:1fr}
+  .resumo{position:static}
+}
+.resumo .msg{margin:.8rem 0 0}

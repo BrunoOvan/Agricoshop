@@ -1,0 +1,40 @@
+/* Topo */
+.logo img{height:44px;display:block}
+.topo{background:var(--verde);color:#fff;display:grid;grid-template-columns:auto 1fr auto auto auto;gap:1.2rem;align-items:center;padding:.7rem 1.5rem}
+.busca{display:flex;height:42px;border-radius:var(--raio);overflow:hidden;background:#fff}
+.busca-todos{background:#000;color:#fff;font-weight:600;padding:0 .9rem;display:grid;place-items:center}
+.busca input{flex:1;border:0;padding:0 .9rem;font:inherit;min-width:0}
+.busca input:focus{outline:none}
+.busca button{border:0;background:#000;color:#fff;width:52px;cursor:pointer}
+.busca button:hover{background:var(--ardosia)}
+.conta{display:flex;gap:.6rem;align-items:center;font-size:.9rem;line-height:1.2}
+.avatar{background:var(--verde-vivo);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-style:normal}
+.pedidos{font-size:.9rem;font-weight:600;line-height:1.2}
+.carrinho{display:flex;align-items:center;gap:.4rem;font-weight:600}
+.cart-ico{position:relative;font-size:1.9rem;filter:grayscale(1) brightness(2)}
+.cart-ico b{position:absolute;top:-6px;right:-10px;background:#ffd84a;color:#000;font-size:.75rem;border-radius:99px;min-width:20px;height:20px;display:grid;place-items:center;filter:none}
+.pulo{animation:pulo .35s}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.45rem;color:#8ff07f}
+.logo img{height:44px;display:block}
+.logo-nome span{color:#4fc3d9}
+
+@keyframes pulo{50%{transform:scale(1.5)}}
+
+/* Menu */
+.menu{background:var(--verde-esc);display:flex;align-items:center;gap:.5rem;padding:0 1.5rem;white-space:nowrap}
+.menu>a{color:#fff;padding:.7rem .8rem;font-size:.95rem;border-bottom:3px solid transparent}
+.menu>a:hover{border-color:var(--verde-vivo)}
+.dep-wrap{position:relative}
+.menu .dep{background:none;border:0;color:#fff;font:700 .95rem "Barlow",sans-serif;padding:.7rem .8rem;cursor:pointer}
+.menu .dep:hover,.menu .dep[aria-expanded="true"]{background:#0e3a05}
+.dep-menu{position:absolute;top:100%;left:0;z-index:20;min-width:270px;background:#fff;border-radius:0 0 12px 12px;box-shadow:0 10px 24px #0004;padding:.4rem;display:grid}
+.dep-menu[hidden]{display:none}
+.dep-menu a{color:var(--texto);padding:.6rem .8rem;border-radius:8px;font-weight:500}
+.dep-menu a:hover{background:var(--menta)}
+
+@media (max-width:860px){
+  .topo{grid-template-columns:1fr auto;gap:.8rem}
+  .busca{grid-column:1/-1;order:5}
+  .pedidos{display:none}
+}
+#sair:hover{text-decoration:underline}

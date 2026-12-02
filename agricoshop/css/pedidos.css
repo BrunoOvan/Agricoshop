@@ -1,0 +1,20 @@
+[hidden]{display:none!important}
+.pedidos-lista{display:flex;flex-direction:column;gap:1rem}
+.pedido{background:var(--ardosia);color:#fff;border-radius:var(--raio);padding:1rem 1.2rem;box-shadow:0 2px 8px #0002}
+.pedido header,.pedido footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.pedido header span:not(.status){color:#b8c4cc;font-size:.9rem;margin-left:.5rem}
+.status{background:#8ff07f;color:#06200a;font-weight:700;font-size:.8rem;padding:.2rem .7rem;border-radius:99px}
+.status.dev{background:#ffd84a;color:#000}
+.pedido ul{list-style:none;padding:0;margin:.8rem 0;border-top:1px solid #3d4b57;border-bottom:1px solid #3d4b57}
+.pedido li{display:flex;justify-content:space-between;padding:.4rem 0}
+.pedido .btn{background:var(--verde-vivo);color:#06200a;width:auto}
+.pedido small{color:#b8c4cc}
+.form-dev{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.8rem}
+.form-dev select{flex:1;min-width:200px;padding:.5rem;border-radius:8px;border:0;font:inherit}
+.nota-pol{margin-top:1.2rem}
+.nota-pol a{color:var(--verde);font-weight:600;text-decoration:underline}
+.vazio{text-align:center;background:var(--claro);border-radius:14px;padding:3rem 1rem;box-shadow:0 6px 24px #0002}
+.vazio-ico{font-size:4rem}
+.vazio h2{color:var(--verde-esc);margin:.5rem 0 .3rem}
+.vazio p{margin-bottom:1.2rem}
+.entrega{margin-top:.6rem;color:#b8c4cc;font-size:.9rem}
